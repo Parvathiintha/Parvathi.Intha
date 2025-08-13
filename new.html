@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parvathi | Portfolio</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f7fa;
+            color: #333;
+        }
+
+        .mytopbar {
+            background: #0d253f;
+            color: white;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .linklist {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .linkitem {
+            margin: 0 15px;
+        }
+
+        .linkstyle {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .linkstyle:hover {
+            color: #1e90ff;
+        }
+
+        .box {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .bighead {
+            color: #0d253f;
+            border-bottom: 2px solid #1e90ff;
+            padding-bottom: 5px;
+        }
+
+        .mytable {
+            border-collapse: collapse;
+            width: 100%;
+            background: white;
+        }
+
+        .mytable,
+        .tablehead,
+        .tablecell {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .tablehead {
+            background: #1e90ff;
+            color: white;
+        }
+
+        .roundpic {
+            border-radius: 50%;
+            border: 3px solid #1e90ff;
+        }
+
+        .myfooter {
+            text-align: center;
+            padding: 12px;
+            background: #0d253f;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="mytopbar">
+        <nav>
+            <ul class="linklist">
+                <li class="linkitem">
+                    <a href="#about" class="linkstyle">About</a>
+                </li>
+                <li class="linkitem"><a href="#education" class="linkstyle">Education</a></li>
+                <li class="linkitem"><a href="#skills" class="linkstyle">Skills</a></li>
+                <li class="linkitem"><a href="#projects" class="linkstyle">Projects</a></li>
+                <li class="linkitem"><a href="#contact" class="linkstyle">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="box">
+        <div style="display: flex; align-items: center; gap: 15px; flex-wrap: wrap;">
+            <img src="photo_page-0001.jpg" width="100" height="100" alt="Parvathi" class="roundpic">
+            <div>
+                <h2 class="bighead">Hi, I'm Parvathi</h2>
+                <p>Email: <a href="mailto:parvathi.intha@gmail.com">parvathi.intha@gmail.com</a></p>
+                <p>Contact: <span style="color: #1e90ff;">7416756074</span></p>
+                <p>Aspiring software developer passionate about problem-solving and building efficient solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="box">
+        <h2 class="bighead">Education</h2>
+        <table class="mytable">
+            <tr>
+                <th class="tablehead">Qualification</th>
+                <th class="tablehead">Institution</th>
+                <th class="tablehead">Percentage</th>
+            </tr>
+            <tr>
+                <td class="tablecell">B.Tech</td>
+                <td class="tablecell">PBR VITS</td>
+                <td class="tablecell">80%</td>
+            </tr>
+            <tr>
+                <td class="tablecell">Intermediate</td>
+                <td class="tablecell">Narayana</td>
+                <td class="tablecell">90%</td>
+            </tr>
+            <tr>
+                <td class="tablecell">SSC</td>
+                <td class="tablecell">Narayana</td>
+                <td class="tablecell">85%</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="skills" class="box">
+        <h2 class="bighead">Technical Skills</h2>
+        <ul>
+            <li>SQL</li>
+            <li>Python</li>
+        </ul>
+    </section>
+
+    <section id="projects" class="box">
+        <h2 class="bighead">Project Experience</h2>
+        <h4>Crop Prediction Using Machine Learning</h4>
+        <p>Developed a machine learning model to predict suitable crops based on weather and soil parameters using
+            algorithms like <strong>Random Forest</strong> and <strong>Linear Regression</strong>.</p>
+    </section>
+
+    <section id="contact" class="box">
+        <h2 class="bighead">Personal Info</h2>
+        <ul>
+            <li><b>Date of Birth:</b> 25/10/2001</li>
+            <li><b>Languages Known:</b> English, Telugu</li>
+            <li><b>Gender:</b> Female</li>
+        </ul>
+    </section>
+
+    <footer class="myfooter">
+        <p>© 2025 Parvathi. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
