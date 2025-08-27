@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar JSON Format</title>
+    <link rel="stylesheet" href="Calendar.json">
+</head>
+<body>
+    <h1> JSON FORMAT TASK -2</h1>
+    <script> 
+
+const calendarData = {
+    "calendar":{
+        "day" : {
+            "format" : "yyyy-MM-dd",
+            "event" : "event_name",
+            "time" : [ "1 AM", "2 AM", "3 AM", "4 AM", "5 AM", "6 AM", "7 AM", "8 AM", "9 AM", "10 AM", "11 AM", "12 PM", "1 PM", "2 PM", "3 PM", "4 PM", "5 PM", "6 PM", "7 PM", "8 PM", "9 PM", "10 PM", "11 PMM"],
+            "ADD_TITLE" : ["Event", "task", "Appointment_schedule"],
+            "time_format" : "+GMT-00:00"
+
+        },
+        "Week" : {
+            "Week_format" : "yyyy-'W'ww",
+            "days": [
+            
+                {"name" : "Monday", "short_name": "Mon" },
+                {"name" : "Tuesday", "short_name": "Tue"},
+                {"name" : "Wednesday", "short_name": "Wed"},
+                {"name" : "Thursday", "short_name": "Thu"},
+                {"name" : "Friday", "short_name": "Fri"},
+                {"name" : "Saturday", "short_name": "Sat"},
+                {"name" : "Sunday", "short_name": "Sun"}
+            ]
+
+        },
+        "Month" :{
+            "Month_format" : "yyyy-MM",
+            "Weeks_format" : ["SON","MON","TUE","WED","THU","FRI","SAT"],
+            "Days _format" : "number"
+        },
+        "year":{
+            "Format" :"yyyy",
+            "months" : [
+                {"name" : "January", 
+                "short_name" :"Jan",
+                 "Order"  : 1,"Dyas_in_month" : 31
+                },
+                {"name" : "February",
+                 "short_name" :"Feb",
+                  "Order"  : 2,
+                "Days_in_month" : 28
+                },
+                {"name" : "March",
+                 "short_name" :"Mar",
+                  "Order"  : 3,
+                "Days_in_month" : 31
+                },
+                {"name" : "April",
+                "short_name" :"Apr", 
+                "Order"  : 4,
+                "Days_in_month": 30
+                },
+                {"name" : "May", "short_name" :"May",
+                 "Order"  : 5 ,
+                "Days_in_month" : 31
+                },
+                {"name" : "June",
+                 "short_name" :"Jun", 
+                 "Order"  : 6,
+                 "Days_in_month" : 30
+                },
+                {"name" : "July",
+                 "short_name" :"Jul", 
+                 "Order"  : 7,
+                 "Days_in_month" : 31
+                },
+                {"name" : "August",
+                 "short_name" :"Aug",
+                  "Order"  : 8,
+                  "Days_in_month" : 31
+                },
+                {"name" : "September", 
+                "short_name" :"Sep",
+                 "Order"  : 9,
+                "Days_in_month" : 30
+                },
+                {"name" : "October", 
+                "short_name" :"Oct", 
+                "Order"  : 10,
+                "Days_in_month" : 31
+                },
+            
+                {"name" : "November",
+                 "short_name" :"Nov",
+                  "Order"  : 11,
+                "Days_in_month" : 30},
+                {"name" : "December", 
+                "short_name" :"Dec",
+                 "Order"  : 12,
+                 "Days_in_month" : 31
+                }
+            ]
+        }
+
+
+    },
+    "Title": {
+        "Create" : ["Event",  "Task" , "Appointment_schedule"],
+         " Month _View" :"MM/yyyy",
+         "My_Calendar" : ["user_name"  , "birthday", "Tasks"] ,
+         "Other _Calendar":[{ "subscribr to calendar"  :"add calendaar" ,
+        "create calendar": "create new calendar",
+        "browse calendar" : {" Reginol Holidays" : ["Holidays in India" ,"Public Holidays" , "Other Observances"]}
+        }],
+        "From URL":  "path to url",
+        "Import" : "import from device/ select file from device" 
+
+    },
+    "Button Title": "Today"   
+
+}
+console.log(calendarData.calendar.Month); 
+
+    </script>
+
+    
+</body>
+</html>
